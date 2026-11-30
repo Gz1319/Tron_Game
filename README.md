@@ -1,2 +1,7 @@
-# Tron
-This is my first game work, its context learn about the movie TRON
+# Tron  
+This is my first game work, its context learn about the movie TRON  
+
+## How to play  
+You always can download the file ~/dist/Tron.jar  
+Then input java -jar "Tron.jar" to start game  
+### Note: your computer must have JAVA_environment  
