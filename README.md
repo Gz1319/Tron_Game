@@ -8,4 +8,6 @@ Then input java -jar "Tron.jar" to start game
 
 ## Thanks for people who finish the work together  
 1038858396-ship-it  
-Gz1319
+Gz1319  
+### The shared repository  
+https://github.com/1038858396-ship-it/Game_Tron
